@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+<header id="main">
+    <h1>Hello, World!</h1>
+</header>
+
+<article id="first">
+    <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim. </p>
+    <img id="ldh" src ="ldh.png" height = "200px">
+</article>
+
+<article id="second">
+    <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim. </p>
+    <img id="ramen" src ="ramen.png" height = "200px">
+</article>
+
+<p onclick ="changeColor()">Click me to change the color of the images</p>
+<p onclick ="changeText()">Click me to change the header and second paragraph</p>
+
+<script>
+    function changeColor() {
+        document.getElementById('ldh').style.filter = "grayscale(100%)";
+        document.getElementById('ramen').style.filter = "grayscale(100%)";
+    }
+
+    function changeText() {
+        document.getElementById('main').style.backgroundColor = "lightgreen";
+        document.getElementById('second').style.backgroundColor = "darkgreen";
+    }
+
+</script>
+
+
+</body>
+</html>
